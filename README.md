@@ -1,5 +1,7 @@
 # Geç Gelen CDC ve SCD2 Ambarı
 
+[![Verify](https://github.com/olcayto-akbudak/cdc-scd2-warehouse/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/olcayto-akbudak/cdc-scd2-warehouse/actions/workflows/ci.yml)
+
 **Depo adı:** `cdc-scd2-warehouse` · Python 3.12+ · bağımsız çalışır · dış paket gerekmez.
 
 Sırasız CDC olaylarından doğru tarihsel müşteri görünümünü atomik olarak oluşturmak.
@@ -65,3 +67,9 @@ GitHub sürümü dosyaları depo kökünde tutar; `app.py` alan motorunu ve CLI 
 ## Bağlantı yaşam döngüsü
 
 SQLite transaction context bağlantıyı kendi başına kapatmaz. `sqlite_session` başarıda commit, hatada rollback yapar ve her durumda dosya tanıtıcısını kapatır. Test başlangıcında kapanan bağlantıya erişimin `ProgrammingError` verdiği kontrol edilir; geçici dosyalar Windows üzerinde kilitli kalmaz.
+
+## İlgili çalışmalar
+
+- [API sözleşmesi analizi](https://github.com/olcayto-akbudak/api-contract-evolution)
+- [Zamansal churn risk modeli](https://github.com/olcayto-akbudak/temporal-churn-risk)
+- [Veri temizleme hattı](https://github.com/olcayto-akbudak/data-cleaning-pipeline-pandas)
